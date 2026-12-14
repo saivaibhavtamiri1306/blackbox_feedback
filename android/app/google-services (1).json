@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "918856934803",
+    "project_id": "blackbox-qa-feedback",
+    "storage_bucket": "blackbox-qa-feedback.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:918856934803:android:d88c126bde1d57b4ca3466",
+        "android_client_info": {
+          "package_name": "com.saivaibhav.blackbox_feedback"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "918856934803-rdhh46knibnepok16t740okvc4jkam2b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.saivaibhav.blackbox_feedback",
+            "certificate_hash": "fb5f3282f10e3e76362015710c2fc6fdad85cf4c"
+          }
+        },
+        {
+          "client_id": "918856934803-voq99b7r8n1ndg9l90l632gjfm0e09ec.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7t-PesYdYdtssA_gSfnqPE5SSihA860A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "918856934803-voq99b7r8n1ndg9l90l632gjfm0e09ec.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
